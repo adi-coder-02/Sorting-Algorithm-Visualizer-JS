@@ -1,0 +1,140 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 1rem 2rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+/* Controls Section */
+#controls {
+    background-color: #ffffff;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#controls label {
+    font-weight: bold;
+    margin-right: 0.5rem;
+}
+
+#controls select, 
+#controls input[type="range"], 
+#controls button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f8f8f8;
+    outline: none;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+#controls button {
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+}
+
+#controls button:hover {
+    background-color: #45a049;
+}
+
+#controls input[type="range"] {
+    width: 150px;
+}
+
+/* Content Section */
+#content {
+    margin: 2rem;
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    line-height: 1.6;
+}
+
+#content h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+#content p {
+    margin: 0.5rem 0;
+    color: #555;
+}
+
+#content ul {
+    margin: 1rem 0;
+    padding-left: 2rem;
+    color: #555;
+}
+
+#content li {
+    margin-bottom: 0.5rem;
+}
+
+/* Visualizer Section */
+#visualizer {
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: #e8e8e8;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+}
+
+.bar {
+    width: 20px;
+    background-color: #4CAF50;
+    margin: 0 2px;
+    transition: height 0.3s, background-color 0.3s;
+    border-radius: 3px;
+}
+
+.bar:hover {
+    background-color: #45a049;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #controls {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    #visualizer {
+        height: 200px;
+    }
+
+    .bar {
+        width: 10px;
+    }
+}

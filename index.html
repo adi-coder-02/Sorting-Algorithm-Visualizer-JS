@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Algorithm Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Sorting Algorithm Visualizer</h1>
+    </header>
+
+    <main>
+        <section id="controls">
+            <label for="algorithm-select">Choose Algorithm:</label>
+            <select id="algorithm-select">
+                <option value="sort">Sort</option>
+                <option value="bubbleSort">Bubble Sort</option>
+                <option value="selectionSort">Selection Sort</option>
+                <option value="insertionSort">Insertion Sort</option>
+                <option value="quickSort">Quick Sort</option>
+                <option value="mergeSort">Merge Sort</option>
+            </select>
+
+            <label for="array-size">Array Size:</label>
+            <input type="range" id="array-size" min="10" max="50" value="20">   
+
+            <label for="speed-control">Speed:</label>
+            <input type="range" id="speed-control" min="1" max="10" value="5">
+
+            <button id="generate-array">Generate New Array</button>
+            <button id="start-sorting">Start</button>
+            <button id="reset">Reset</button>
+        </section>
+
+        <div id="content">
+            <h1>Sorting Algorithms</h1>
+            <p>A Sorting Algorithm is used to rearrange a given array or list of elements in an order. Sorting is provided in library implementation of most of the programming languages</p>
+            <p>The sorting algorithm is important in Computer Science because it reduces the complexity of a problem. There is a wide range of applications for these algorithms, including searching algorithms, database algorithms, divide and conquer methods, and data structure algorithms.</p>
+            <p>Sorting algorithms are used to optimize the performance of data. It is important to know which algorithm is best for a particular situation. The best sorting algorithm is the one that is most efficient for the data set you are working with.</p>
+            <p>There are many different sorting algorithms, each with its own strengths and weaknesses. Some are better suited for small data sets, while others are better for large data sets. Some are more efficient than others, while some are easier to implement.</p>
+            <p>Sorting algorithms can be classified into two categories: comparison-based and non-comparison-based. Comparison-based algorithms compare elements in the data set to determine their order, while non-comparison-based algorithms do not compare elements directly.</p>
+            <p>Some of the most common sorting algorithms include:</p>
+            <ul>
+                <li>bubble sort</li>
+                <li>selection sort</li>
+                <li>insertion sort</li>
+                <li>quick sort</li>
+                <li>merge sort</li>
+            </ul>
+        </div>
+
+        <section id="visualizer">
+            <!-- Bars or other visualization elements will be dynamically added here -->
+             
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+    
+</body>
+</html>
